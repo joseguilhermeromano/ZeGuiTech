@@ -1,0 +1,13 @@
+@import '@zegui/config/tailwind/theme.css';
+
+/*
+ * Tailwind's automatic source detection does not follow the pnpm workspace
+ * symlinks into sibling packages, so class usage inside `@zegui/ui` and
+ * `@zegui/animations` would otherwise be silently purged from the build.
+ */
+@source '../../../../packages/ui/src';
+@source '../../../../packages/animations/src';
+
+body {
+  @apply bg-background text-foreground font-sans antialiased;
+}

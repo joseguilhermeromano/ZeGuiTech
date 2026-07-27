@@ -1,0 +1,32 @@
+{
+  "name": "@zegui/config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./eslint/base": "./eslint/base.js",
+    "./eslint/react": "./eslint/react.js",
+    "./eslint/next": "./eslint/next.js",
+    "./typescript/base.json": "./typescript/base.json",
+    "./typescript/react-library.json": "./typescript/react-library.json",
+    "./typescript/nextjs.json": "./typescript/nextjs.json",
+    "./tailwind/theme.css": "./tailwind/theme.css",
+    "./testing/vitest.base": "./testing/vitest.base.js",
+    "./testing/vitest.setup": "./testing/vitest.setup.ts"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.19.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.19.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-jsx-a11y": "^6.10.2",
+    "eslint-plugin-react": "^7.37.4",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.22.0",
+    "vite-tsconfig-paths": "^5.1.4",
+    "vitest": "^3.0.4",
+    "vitest-axe": "^0.1.0"
+  }
+}
