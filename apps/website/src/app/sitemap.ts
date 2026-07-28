@@ -1,6 +1,11 @@
 import type { MetadataRoute } from 'next';
 import { siteConfig } from '@/shared/config/site';
 
+// Exigido pelo `output: 'export'`: sem isso o Next não sabe pré-renderizar
+// esta rota como arquivo estático em build time (ela usa `new Date()`, um
+// valor dinâmico por padrão).
+export const dynamic = 'force-static';
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
