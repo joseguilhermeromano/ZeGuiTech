@@ -7,7 +7,7 @@ export const siteConfig = {
   locale: 'pt-BR',
   nav: [
     { label: 'Início', href: '/' },
-    { label: 'Sobre', href: '/about' },
-    { label: 'Contato', href: '/contact' },
+    { label: 'Sobre', href: '/#sobre' },
+    { label: 'Contato', href: '/#contato' },
   ],
 } as const;

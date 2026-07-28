@@ -1,4 +1,4 @@
-import { Hero } from '@/features/home';
+import { LandingPage } from '@/features/landing';
 import { buildPersonJsonLd } from '@/shared/lib/structured-data';
 
 export default function Home() {
@@ -10,7 +10,7 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
       />
-      <Hero />
+      <LandingPage />
     </>
   );
 }
